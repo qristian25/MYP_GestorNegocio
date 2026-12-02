@@ -35,7 +35,7 @@ El sistema gestiona de forma diferenciada las tres tecnologías de impresión de
 - **Localización Google Maps:** Integración de mapa interactivo y botón de navegación directa con las coordenadas oficiales `17°11'29.5"S 70°56'19.6"W` en el Centro Comercial La Gran Vía / Stand 12.
 
 ### 2. Panel Administrativo (`admin.html`)
-- **Acceso Restringido:** Usuario: `luismarca` | Contraseña: `123456`.
+- **Acceso Restringido:** Usuario: `luismarca` | Contraseña: `luciernaga`.
 - **Monitoreo de Hardware (Las 3 Impresoras):**
   - Estado de conectividad de Canon (Red IP 192.168.1.50), Epson (USB001) y Plotter (Red IP 192.168.1.52).
   - Contadores de impresiones por formato (A5, A4, A3, A2, A1).
